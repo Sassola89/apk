@@ -1,0 +1,77 @@
+.class public Lcom/android/billingclient/api/a$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/billingclient/api/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "a"
+.end annotation
+
+
+# instance fields
+.field public a:I
+
+.field public b:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lg1/G;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    const-string p1, ""
+
+    .line 6
+    iput-object p1, p0, Lcom/android/billingclient/api/a$a;->b:Ljava/lang/String;
+
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Lcom/android/billingclient/api/a;
+    .locals 2
+
+    .line 1
+    new-instance v0, Lcom/android/billingclient/api/a;
+
+    invoke-direct {v0}, Lcom/android/billingclient/api/a;-><init>()V
+
+    iget v1, p0, Lcom/android/billingclient/api/a$a;->a:I
+
+    invoke-static {v0, v1}, Lcom/android/billingclient/api/a;->e(Lcom/android/billingclient/api/a;I)V
+
+    iget-object v1, p0, Lcom/android/billingclient/api/a$a;->b:Ljava/lang/String;
+
+    invoke-static {v0, v1}, Lcom/android/billingclient/api/a;->d(Lcom/android/billingclient/api/a;Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+.method public b(Ljava/lang/String;)Lcom/android/billingclient/api/a$a;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/android/billingclient/api/a$a;->b:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public c(I)Lcom/android/billingclient/api/a$a;
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lcom/android/billingclient/api/a$a;->a:I
+
+    return-object p0
+.end method
